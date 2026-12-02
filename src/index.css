@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #0D261C;
+  --color-forest-mid: #143628;
+  --color-emerald: #235D47;
+  --color-emerald-soft: #2D7359;
+  --color-sage: #3E7062;
+  --color-mint-border: #A3CBB7;
+  --color-ivory: #F6F2EA;
+  --color-cream: #FAF7F0;
+  --color-sand: #ECE5D8;
+  --color-champagne: #DFC27D;
+  --color-gold-deep: #A67F2E;
+  --color-caramel: #C07A3E;
+  --color-terracotta: #9E4B2B;
+  --color-ink: #14261E;
+  --color-ink-muted: #4A5D54;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Signature architectural arch inspired by Rich Look's 3 emerald-wall mirrors */
+.arch-frame {
+  border-radius: 9999px 9999px 20px 20px;
+}
+
+.arch-card {
+  border-radius: 160px 160px 18px 18px;
+}
+
+.soft-shadow {
+  box-shadow: 0 14px 40px -16px rgba(13, 38, 28, 0.12);
+}
+
+.gold-glow {
+  box-shadow: 0 10px 30px -10px rgba(223, 194, 125, 0.35);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Botanical subtle background pattern */
+.botanical-dots {
+  background-image: radial-gradient(rgba(35, 93, 71, 0.08) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
